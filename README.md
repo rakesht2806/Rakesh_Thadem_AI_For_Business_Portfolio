@@ -42,8 +42,8 @@ Explored how neural networks learn patterns from data and solve complex predicti
 Learned how computers process and analyze human language using natural language processing techniques.<br>
 
 ## Link to the Project Notebooks<br>
-
-[View My AI for Business Projects on Google Drive]((https://drive.google.com/drive/folders/1jfWhuDWQUuBDaNCCFrCQgKzmLEgQ9DCz?usp=sharing))<br>
+https://drive.google.com/drive/folders/1jfWhuDWQUuBDaNCCFrCQgKzmLEgQ9DCz?usp=sharing
+<br>
 
 ## Conclusion<br>
 
