@@ -43,7 +43,7 @@ Learned how computers process and analyze human language using natural language 
 
 ## Link to the Project Notebooks<br>
 
-[View My AI for Business Projects on Google Drive]([PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1jfWhuDWQUuBDaNCCFrCQgKzmLEgQ9DCz?usp=sharing))<br>
+[View My AI for Business Projects on Google Drive]((https://drive.google.com/drive/folders/1jfWhuDWQUuBDaNCCFrCQgKzmLEgQ9DCz?usp=sharing))<br>
 
 ## Conclusion<br>
 
